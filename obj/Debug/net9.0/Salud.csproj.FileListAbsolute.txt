@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\Salud\bin\Debug\net9.0\SistemaTriage.exe
+C:\Users\User\Desktop\Salud\bin\Debug\net9.0\SistemaTriage.deps.json
+C:\Users\User\Desktop\Salud\bin\Debug\net9.0\SistemaTriage.runtimeconfig.json
+C:\Users\User\Desktop\Salud\bin\Debug\net9.0\SistemaTriage.dll
+C:\Users\User\Desktop\Salud\bin\Debug\net9.0\SistemaTriage.pdb
+C:\Users\User\Desktop\Salud\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.AssemblyInfo.cs
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.csproj.Up2Date
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\SistemaTriage.dll
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\refint\SistemaTriage.dll
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\SistemaTriage.pdb
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\Salud.genruntimeconfig.cache
+C:\Users\User\Desktop\Salud\obj\Debug\net9.0\ref\SistemaTriage.dll
